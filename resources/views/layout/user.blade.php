@@ -322,11 +322,12 @@
 
                         <!-- Nama Pengguna -->
                         <li class="nav-item ms-lg-1">
-                            <span class="ct-user-pill"
-                                  title="{{ auth()->user()->name }}">
+                            <a href="{{ route('profile.edit') }}"
+                            class="ct-user-pill text-decoration-none"
+                            title="Edit Profil ({{ auth()->user()->name }})">
                                 <i class="bi bi-person-circle"></i>
                                 <span>{{ auth()->user()->name }}</span>
-                            </span>
+                            </a>
                         </li>
 
                         <!-- Logout -->
